@@ -6,12 +6,12 @@
     
       <text x="36" y="66" fill="#5C574F" font-size="14">Dart</text>
       <rect x="168" y="54" width="520" height="12" rx="6" fill="#E6DFD4"/>
-      <rect x="168" y="54" width="198" height="12" rx="6" fill="#1B8A96"/>
-      <text x="844" y="66" fill="#5C574F" font-size="14" text-anchor="end">38%</text>
+      <rect x="168" y="54" width="203" height="12" rx="6" fill="#1B8A96"/>
+      <text x="844" y="66" fill="#5C574F" font-size="14" text-anchor="end">39%</text>
       <text x="36" y="98" fill="#5C574F" font-size="14">TypeScript</text>
       <rect x="168" y="86" width="520" height="12" rx="6" fill="#E6DFD4"/>
-      <rect x="168" y="86" width="135" height="12" rx="6" fill="#1B8A96"/>
-      <text x="844" y="98" fill="#5C574F" font-size="14" text-anchor="end">26%</text>
+      <rect x="168" y="86" width="130" height="12" rx="6" fill="#1B8A96"/>
+      <text x="844" y="98" fill="#5C574F" font-size="14" text-anchor="end">25%</text>
       <text x="36" y="130" fill="#5C574F" font-size="14">Java</text>
       <rect x="168" y="118" width="520" height="12" rx="6" fill="#E6DFD4"/>
       <rect x="168" y="118" width="114" height="12" rx="6" fill="#1B8A96"/>
